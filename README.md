@@ -69,4 +69,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow and pull req
 
 ## License
 
-No license has been selected yet. The repository owner must choose and add a license before others have explicit permission to use, modify, or redistribute this code.
+This project is licensed under the [MIT License](LICENSE).
