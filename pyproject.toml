@@ -1,11 +1,12 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "fuzzy-cmean-clustring"
 version = "0.1.0"
 description = "Fuzzy c-means clustering with Bokeh visualization"
+license = "MIT"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
